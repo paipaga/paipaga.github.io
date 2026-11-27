@@ -1,136 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>José Pacheco</title>
-<meta name="description" content="José Pacheco — Informatics and Computing Engineering student at FEUP, Porto. Projects, experience and contact.">
-<meta name="theme-color" content="#0b0b0b">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>José Pacheco</title>
+  <meta name="description"
+    content="José Pacheco — Informatics and Computing Engineering student at FEUP, Porto. Projects, experience and contact.">
+  <meta name="theme-color" content="#0b0b0b">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 
-<!-- Content first, then the code that renders it -->
-<script src="js/content.js" defer></script>
-<script src="js/main.js" defer></script>
+  <!-- Content first, then the code that renders it -->
+  <script src="js/content.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
+
 <body>
 
-<!-- ============ HEADER ============ -->
-<header class="topbar" id="top">
-  <a href="#home" class="logo">paipaga<span class="cursor">_</span></a>
-  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
-    <span></span><span></span>
-  </button>
-  <nav class="nav" id="nav" aria-label="Sections">
-    <a href="#about"><i>01</i>About</a>
-    <a href="#work"><i>02</i>Work</a>
-    <a href="#experience"><i>03</i>Experience</a>
-    <a href="#focus"><i>04</i>Focus</a>
-    <a href="#contact"><i>05</i>Contact</a>
-  </nav>
-</header>
+  <!-- ============ HEADER ============ -->
+  <header class="topbar" id="top">
+    <a href="#home" class="logo">paipaga<span class="cursor">_</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#about"><i>01</i>About</a>
+      <a href="#work"><i>02</i>Work</a>
+      <a href="#experience"><i>03</i>Experience</a>
+      <a href="#focus"><i>04</i>Focus</a>
+      <a href="#contact"><i>05</i>Contact</a>
+    </nav>
+  </header>
 
-<main>
+  <main>
 
-<!-- ============ HERO ============ -->
-<section class="hero wrap" id="home">
-  <div class="hero-text">
-    <p class="kicker">// Informatics &amp; Computing Engineering @ FEUP</p>
-    <h1>José<br><mark>Pacheco</mark></h1>
-    <p class="hero-lead">Third-year student building software end to end — from device drivers on MINIX to Flutter apps, machine-learning models and AI agents.</p>
-    <div class="cta">
-      <a class="btn" href="#work">See my work <span aria-hidden="true">→</span></a>
-      <a class="btn ghost" href="#contact">Get in touch</a>
+    <!-- ============ HERO ============ -->
+    <section class="hero wrap" id="home">
+      <div class="hero-text">
+        <p class="kicker">// Informatics &amp; Computing Engineering @ FEUP</p>
+        <h1>José<br><mark>Pacheco</mark></h1>
+        <p class="hero-lead">Third-year student building software end to end — from device drivers on MINIX to Flutter
+          apps, machine-learning models and AI agents.</p>
+        <div class="cta">
+          <a class="btn" href="#work">See my work <span aria-hidden="true">→</span></a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+        <ul class="facts">
+          <li>Felgueiras, Porto</li>
+          <li>2× hackathon podium</li>
+          <li>Open to opportunities</li>
+        </ul>
+      </div>
+      <figure class="portrait">
+        <img src="images/profile.png" alt="Portrait of José Pacheco" width="800" height="800">
+        <figcaption>The developer</figcaption>
+      </figure>
+    </section>
+
+    <!-- Scrolling skills strip (decorative; the same list appears in About) -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track" id="ticker"></div>
     </div>
-    <ul class="facts">
-      <li>Felgueiras, Porto</li>
-      <li>2× hackathon podium</li>
-      <li>Open to opportunities</li>
-    </ul>
-  </div>
-  <figure class="portrait">
-    <img src="images/profile.png" alt="Portrait of José Pacheco" width="800" height="800">
-    <figcaption>fig. 01 — the developer</figcaption>
-  </figure>
-</section>
 
-<!-- Scrolling skills strip (decorative; the same list appears in About) -->
-<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+    <!-- ============ ABOUT ============ -->
+    <section class="section wrap" id="about">
+      <div class="sec-head rv"><span class="sec-num">01</span>
+        <h2>About</h2>
+      </div>
+      <div class="about">
+        <p class="about-big rv">I like understanding how a system works <mark>end to end</mark> — and then making it
+          work better.</p>
+        <div class="about-text rv">
+          <p>I'm a third-year Informatics and Computing Engineering student at FEUP, interested in cybersecurity, web
+            development, algorithms and software development in general. I care about clean code, working well in a team
+            and solving problems properly, not just quickly.</p>
+          <p>That has taken me from writing device drivers for a game on MINIX to shipping a Flutter app with a team of
+            five, two hackathon podiums, and building a machine-learning model and an AI agent for a real web
+            application at Softideia.</p>
+          <p>I'm a proactive learner, looking for opportunities to keep doing this in a professional environment.</p>
+        </div>
+      </div>
+      <div class="boxes rv">
+        <div class="box">
+          <p class="label">Toolbox</p>
+          <ul class="chips" id="skills"></ul>
+        </div>
+        <div class="box">
+          <p class="label">Languages</p>
+          <ul class="langs" id="langs"></ul>
+        </div>
+      </div>
+    </section>
 
-<!-- ============ ABOUT ============ -->
-<section class="section wrap" id="about">
-  <div class="sec-head rv"><span class="sec-num">01</span><h2>About</h2></div>
-  <div class="about">
-    <p class="about-big rv">I like understanding how a system works <mark>end to end</mark> — and then making it work better.</p>
-    <div class="about-text rv">
-      <p>I'm a third-year Informatics and Computing Engineering student at FEUP, interested in cybersecurity, web development, algorithms and software development in general. I care about clean code, working well in a team and solving problems properly, not just quickly.</p>
-      <p>That has taken me from writing device drivers for a game on MINIX to shipping a Flutter app with a team of five, two hackathon podiums, and building a machine-learning model and an AI agent for a real web application at Softideia.</p>
-      <p>I'm a proactive learner, looking for opportunities to keep doing this in a professional environment.</p>
-    </div>
-  </div>
-  <div class="boxes rv">
-    <div class="box">
-      <p class="label">Toolbox</p>
-      <ul class="chips" id="skills"></ul>
-    </div>
-    <div class="box">
-      <p class="label">Languages</p>
-      <ul class="langs" id="langs"></ul>
-    </div>
-  </div>
-</section>
+    <!-- ============ WORK ============ -->
+    <section class="section wrap" id="work">
+      <div class="sec-head rv"><span class="sec-num">02</span>
+        <h2>Work</h2><span class="sec-count" id="pcount"></span>
+      </div>
+      <p class="sec-lead rv">Academic projects and hackathon builds — most of them made in a team, all of them on
+        GitHub.</p>
+      <div class="projects" id="projects"></div>
+    </section>
 
-<!-- ============ WORK ============ -->
-<section class="section wrap" id="work">
-  <div class="sec-head rv"><span class="sec-num">02</span><h2>Work</h2><span class="sec-count" id="pcount"></span></div>
-  <p class="sec-lead rv">Academic projects and hackathon builds — most of them made in a team, all of them on GitHub.</p>
-  <div class="projects" id="projects"></div>
-</section>
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section wrap" id="experience">
+      <div class="sec-head rv"><span class="sec-num">03</span>
+        <h2>Experience</h2>
+      </div>
+      <p class="sec-lead rv">Work, competitions and education — the milestones so far.</p>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
 
-<!-- ============ EXPERIENCE ============ -->
-<section class="section wrap" id="experience">
-  <div class="sec-head rv"><span class="sec-num">03</span><h2>Experience</h2></div>
-  <p class="sec-lead rv">Work, competitions and education — the milestones so far.</p>
-  <ol class="timeline" id="timeline"></ol>
-</section>
+    <!-- ============ FOCUS ============ -->
+    <section class="section wrap" id="focus">
+      <div class="sec-head rv"><span class="sec-num">04</span>
+        <h2>Focus</h2>
+      </div>
+      <p class="sec-lead rv">The areas I keep coming back to, in class and outside it.</p>
+      <div class="focus" id="focusGrid"></div>
+    </section>
 
-<!-- ============ FOCUS ============ -->
-<section class="section wrap" id="focus">
-  <div class="sec-head rv"><span class="sec-num">04</span><h2>Focus</h2></div>
-  <p class="sec-lead rv">The areas I keep coming back to, in class and outside it.</p>
-  <div class="focus" id="focusGrid"></div>
-</section>
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner">
+        <div class="rv">
+          <p class="kicker dark">05 // Contact</p>
+          <h2 class="contact-title">Let's build something.</h2>
+          <p class="contact-lead">An internship, a job, a project idea or just a question — my inbox is open.</p>
+        </div>
+        <div class="links rv" id="links"></div>
+      </div>
+    </section>
 
-<!-- ============ CONTACT ============ -->
-<section class="contact" id="contact">
-  <div class="wrap contact-inner">
-    <div class="rv">
-      <p class="kicker dark">05 // Contact</p>
-      <h2 class="contact-title">Let's build something.</h2>
-      <p class="contact-lead">An internship, a job, a project idea or just a question — my inbox is open.</p>
-    </div>
-    <div class="links rv" id="links"></div>
-  </div>
-</section>
+  </main>
 
-</main>
+  <footer class="footer wrap">
+    <span>© 2026 José Pacheco</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
 
-<footer class="footer wrap">
-  <span>© 2026 José Pacheco</span>
-  <a href="#home">Back to top ↑</a>
-</footer>
-
-<!-- ============ IMAGE VIEWER ============ -->
-<dialog class="lightbox" id="lightbox" aria-label="Project image">
-  <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
-  <button class="lb-nav prev" id="lbPrev" aria-label="Previous image">←</button>
-  <img id="lbImg" alt="">
-  <button class="lb-nav next" id="lbNext" aria-label="Next image">→</button>
-  <p class="lb-cap" id="lbCap"></p>
-</dialog>
+  <!-- ============ IMAGE VIEWER ============ -->
+  <dialog class="lightbox" id="lightbox" aria-label="Project image">
+    <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+    <button class="lb-nav prev" id="lbPrev" aria-label="Previous image">←</button>
+    <img id="lbImg" alt="">
+    <button class="lb-nav next" id="lbNext" aria-label="Next image">→</button>
+    <p class="lb-cap" id="lbCap"></p>
+  </dialog>
 
 </body>
+
 </html>
