@@ -252,6 +252,7 @@ mark { background: var(--y); color: var(--on-y); padding: 0 .12em; box-decoratio
 .lk-a { font-size: 22px; transition: transform .25s; }
 .lk:hover { padding-left: 12px; }
 .lk:hover .lk-a { transform: translate(4px, -4px); }
+.lk.copied .lk-a { transform: none; font: 600 14px var(--mono); background: var(--on-y); color: var(--y); padding: 4px 10px; white-space: nowrap; }
 
 .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-block: 32px; font: 13px var(--mono); color: var(--mute); }
 .footer a:hover { color: var(--y); }

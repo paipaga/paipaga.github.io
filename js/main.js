@@ -158,6 +158,22 @@
     </a>`;
   }).join("");
 
+  /* Email: mailto only works if the visitor has a mail app set up, so the
+     click also copies the address and shows a "Copied" confirmation. */
+  $$('.lk[href^="mailto:"]').forEach(a => {
+    a.addEventListener("click", () => {
+      const address = a.getAttribute("href").replace(/^mailto:/, "");
+      if (!navigator.clipboard) return;
+      navigator.clipboard.writeText(address).then(() => {
+        const arrow = a.querySelector(".lk-a");
+        a.classList.add("copied");
+        arrow.textContent = "Copied ✓";
+        clearTimeout(a._t);
+        a._t = setTimeout(() => { a.classList.remove("copied"); arrow.textContent = "↗"; }, 2200);
+      }).catch(() => {});
+    });
+  });
+
 
   /* ---------- header: border on scroll + mobile menu ---------- */
   const header = $("#top"), nav = $("#nav"), menuBtn = $("#menuBtn");
