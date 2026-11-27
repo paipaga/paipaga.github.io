@@ -90,7 +90,16 @@ window.SITE = {
   ],
 
   /* ---------- Experience (newest first) ----------
-     badge is optional: ["2nd", "Place"] */
+     badge is optional: ["2nd", "Place"]
+     team is optional — a "thanks to the team" box under the entry:
+       team: {
+         title: "Thanks to the team",          // optional, this is the default
+         note:  "A sentence of thanks.",       // optional
+         people: [                             // optional; url is optional too
+           { name: "Name Surname", url: "https://github.com/their-user" },
+           { name: "Name Surname" }
+         ]
+       }                                                                    */
   experience: [
     {
       when: "October 2026",
@@ -99,7 +108,15 @@ window.SITE = {
       org: "Porto",
       d: "Co-developed SmartCampus, a digital twin of a classroom floor that streams live sensor data over MQTT and lets operators control the building from a dashboard.",
       tags: ["Python", "MQTT", "IoT"],
-      badge: ["3rd", "Place"]
+      badge: ["3rd", "Place"],
+      team: {
+        note: "A podium is never a solo effort. Thank you to my teammates for the ideas, the long hours and the good mood all the way to the finish.",
+        people: [
+          { name: "Gabriela Felgueiras", url: "https://www.linkedin.com/in/gabrielafelgueiras/" },
+          { name: "Luís Lima", url: "https://www.linkedin.com/in/luislima9970/" },
+          { name: "Vasco Castanheira", url: "https://www.linkedin.com/in/vasco-castanheira-67370337b/" }
+        ]
+      }
     },
     {
       when: "July 2026",
@@ -116,7 +133,15 @@ window.SITE = {
       org: "FEUP · 24-hour competition",
       d: "Predicted weather and road-accident risk with machine learning and turned it into an emergency-fleet deployment plan, competing against multi-disciplinary teams in a team of 4.",
       tags: ["Python", "Machine learning", "Teamwork"],
-      badge: ["2nd", "Place"]
+      badge: ["2nd", "Place"],
+      team: {
+        note: "24 hours, very little sleep and a 2nd place we earned together. Thank you to the best team I could have asked for.",
+        people: [
+          { name: "Gabriela Felgueiras", url: "https://www.linkedin.com/in/gabrielafelgueiras/" },
+          { name: "Luís Lima", url: "https://www.linkedin.com/in/luislima9970/" },
+          { name: "Vasco Castanheira", url: "https://www.linkedin.com/in/vasco-castanheira-67370337b/" }
+        ]
+      }
     },
     {
       when: "Sep 2024 — Present",

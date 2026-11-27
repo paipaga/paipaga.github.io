@@ -207,6 +207,16 @@ mark { background: var(--y); color: var(--on-y); padding: 0 .12em; box-decoratio
 .tl-body h3 { margin: 0 0 6px; font-size: clamp(24px, 2.6vw, 36px); line-height: 1.15; letter-spacing: -.03em; }
 .tl-org { margin: 0 0 16px; color: var(--mute); }
 .tl-desc { margin: 0 0 20px; max-width: 68ch; }
+/* "thanks to the team" note inside an experience entry */
+.thanks {
+  margin-top: 24px; max-width: 68ch; padding: 18px 22px;
+  background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--y);
+}
+.thanks-label { margin: 0 0 8px; font: 600 12px var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--y); }
+.thanks-note { margin: 0; font-style: italic; color: var(--ink); }
+.thanks-people { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.thanks-people li > * { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); font-size: 15px; transition: border-color .2s, color .2s; }
+.thanks-people a:hover { border-color: var(--y); color: var(--y); }
 .sticker {
   display: inline-block; vertical-align: middle; margin-left: 10px;
   background: var(--y); color: var(--on-y); font: 700 13px var(--mono); text-transform: uppercase; letter-spacing: .06em;

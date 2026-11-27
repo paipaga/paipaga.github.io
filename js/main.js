@@ -109,6 +109,17 @@
 
 
   /* ---------- experience timeline ---------- */
+  const person = p => p.url
+    ? `<li><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)} <span aria-hidden="true">↗</span></a></li>`
+    : `<li><span>${esc(p.name)}</span></li>`;
+
+  const thanks = t => !t ? "" : `
+    <aside class="thanks">
+      <p class="thanks-label"><span aria-hidden="true">♥</span> ${esc(t.title || "Thanks to the team")}</p>
+      ${t.note ? `<p class="thanks-note">${esc(t.note)}</p>` : ""}
+      ${t.people && t.people.length ? `<ul class="thanks-people">${t.people.map(person).join("")}</ul>` : ""}
+    </aside>`;
+
   $("#timeline").innerHTML = experience.map(e => `
     <li class="tl rv">
       <div class="tl-when">${esc(e.when)}</div>
@@ -118,6 +129,7 @@
         <p class="tl-org">${esc(e.org)}</p>
         <p class="tl-desc">${esc(e.d)}</p>
         <ul class="tags">${tagList(e.tags)}</ul>
+        ${thanks(e.team)}
       </div>
     </li>`).join("");
 
